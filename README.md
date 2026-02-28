@@ -19,7 +19,7 @@ Retro punk game hub built with Next.js (App Router + TypeScript).
 - [x] Session 1 foundation: project scaffold, design system, landing page skeleton
 - [x] Shared game route shell and central game catalog
 - [x] Session 2: first fully playable game (`tic-tac-toe`)
-- [ ] Session 3: playable `snake`
+- [x] Session 3: playable `snake`
 - [ ] Session 4: playable `pong`
 - [ ] Session 5: playable `breakout` + final polish
 

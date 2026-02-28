@@ -495,6 +495,114 @@ a {
   gap: 0.7rem;
 }
 
+.snake-root {
+  display: grid;
+  gap: 1rem;
+}
+
+.snake-status {
+  margin: 0;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.84rem;
+}
+
+.snake-scoreboard {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.snake-scoreboard p {
+  margin: 0;
+  border: 2px solid var(--ink-900);
+  border-radius: 0.55rem;
+  background: rgba(255, 242, 221, 0.95);
+  padding: 0.6rem 0.45rem;
+  text-align: center;
+  font-size: 0.84rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.snake-board-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.snake-grid {
+  width: min(88vw, 520px);
+  border: 3px solid var(--ink-900);
+  border-radius: 0.65rem;
+  background: rgba(20, 19, 19, 0.2);
+  box-shadow: 4px 4px 0 var(--ink-900);
+  padding: 0.45rem;
+  display: grid;
+  grid-template-columns: repeat(16, minmax(0, 1fr));
+  gap: 0.2rem;
+}
+
+.snake-cell {
+  aspect-ratio: 1 / 1;
+  border-radius: 0.18rem;
+  background: rgba(255, 242, 221, 0.28);
+}
+
+.snake-cell.is-body {
+  background: var(--teal-500);
+}
+
+.snake-cell.is-head {
+  background: var(--teal-300);
+  box-shadow: inset 0 0 0 2px var(--ink-900);
+}
+
+.snake-cell.is-food {
+  background: var(--red-400);
+  box-shadow: inset 0 0 0 2px var(--ink-900);
+}
+
+.snake-dpad {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 84px));
+  gap: 0.45rem;
+  align-items: center;
+  width: fit-content;
+}
+
+.snake-dpad .btn-base {
+  min-width: 0;
+  padding-inline: 0.65rem;
+}
+
+.snake-dpad-up {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.snake-dpad-left {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.snake-dpad-right {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+.snake-dpad-down {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.snake-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
 @media (max-width: 740px) {
   .page {
     padding: 1rem;
@@ -516,5 +624,13 @@ a {
 
   .ttt-scoreboard {
     grid-template-columns: 1fr;
+  }
+
+  .snake-scoreboard {
+    grid-template-columns: 1fr;
+  }
+
+  .snake-dpad {
+    grid-template-columns: repeat(3, minmax(0, 72px));
   }
 }

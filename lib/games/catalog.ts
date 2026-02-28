@@ -6,11 +6,11 @@ export const games: GameDefinition[] = [
     slug: "snake",
     tagline: "Thread the maze, eat pixels, avoid your own tail.",
     difficulty: "Easy",
-    status: "coming-soon",
+    status: "playable",
     controls: ["Arrow keys or WASD to steer", "Tap controls on mobile"],
     isFeatured: true,
     accent: "teal",
-    notes: "Grid movement, food spawn logic, score, and high score persistence."
+    notes: "Playable now: score tracking, local high score, keyboard and touch input."
   },
   {
     title: "Pong",
